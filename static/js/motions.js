@@ -127,7 +127,8 @@
     left.textContent = before;
     right.textContent = after;
     video.setAttribute("aria-label", description);
-    video.title = description;
+    if (example.reference) video.removeAttribute("title");
+    else video.title = description;
     if (link) history.replaceState(null, "", "#motions-" + example.id);
     const src = "./static/videos/transfers/" + transfer.id + "/" + example.id + ".mp4";
     if (video.getAttribute("src") === src) return;
