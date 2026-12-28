@@ -65,6 +65,8 @@ $(document).ready(function() {
         player.currentTime = player.duration / 100 * this.value;
       })
     }, false);*/
+    // The DOPO page has no interpolation widget or corresponding frame sequence.
+    if (!document.getElementById('interpolation-slider')) return;
     preloadInterpolationImages();
 
     $('#interpolation-slider').on('input', function(event) {

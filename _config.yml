@@ -1,0 +1,11 @@
+# Leave the training code, weights and their symlinks out of the Pages build.
+exclude:
+  - bash
+  - configs
+  - evaluators
+  - models
+  - src
+  - stats
+  - "*.py"
+  - "*.sh"
+  - requirements_clean.txt
