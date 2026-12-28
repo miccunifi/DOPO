@@ -58,10 +58,8 @@
   const dots = find(".motion-dots");
   const player = find(".motion-player");
   const video = find("video");
-  const [left, right] = find(".motion-labels").children;
-  const originalLabels = [left.textContent, right.textContent, video.getAttribute("aria-label")];
-  const referenceLabels = ["MotionX zero-shot", right.textContent,
-    "StableMoFusion with MotionX zero-shot on the left and After DOPO on the right. The original video labels the right panel “HumanML3D Ref. Swap”."];
+  const left = find(".motion-labels span");
+  const originalLeft = left.textContent;
   const poster = video.poster;
   const previous = find(".motion-prev");
   const next = find(".motion-next");
@@ -123,12 +121,9 @@
     find(".motion-count").textContent = count;
     find("#motion-position").textContent = transfer.name + ", example " + count + ". ";
     find("#motion-text").textContent = example.prompt;
-    const [before, after, description] = example.reference ? referenceLabels : originalLabels;
-    left.textContent = before;
-    right.textContent = after;
-    video.setAttribute("aria-label", description);
+    left.textContent = example.reference ? "MotionX zero-shot" : originalLeft;
     if (example.reference) video.removeAttribute("title");
-    else video.title = description;
+    else video.title = "Pretrained model on the left and DOPO on the right";
     if (link) history.replaceState(null, "", "#motions-" + example.id);
     const src = "./static/videos/transfers/" + transfer.id + "/" + example.id + ".mp4";
     if (video.getAttribute("src") === src) return;
