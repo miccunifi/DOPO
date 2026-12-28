@@ -37,6 +37,17 @@
       { id: "m15", prompt: "a person is spinning and a circle and then kicks his red foot." },
       { id: "m16", prompt: "a person uses right arm to hit down to the left and then the left arm crosses over the right side of the body." },
       { id: "m19", prompt: "a standing person raises their hands to touch the back of the left wrist with the right hand and then lowers their hands again." },
+      { id: "x57", reference: true, prompt: "from a standing position, the person slowly walks in a circle, counter-clockwise, and then stops" },
+      { id: "x58", reference: true, prompt: "she jumps up and down, kicking her heels in the air." },
+      { id: "x59", reference: true, prompt: "the person walked in a complete oval" },
+      { id: "x60", reference: true, prompt: "a person hops on their left foot then their right" },
+      { id: "x61", reference: true, prompt: "a man walkes slowly forward" },
+      { id: "x63", reference: true, prompt: "a person bounces up and down on their toes with their arms bouncing along loosely by their sides." },
+      { id: "x64", reference: true, prompt: "a person moves backwards then forwards then jumps." },
+      { id: "x65", reference: true, prompt: "a person stands, waving back and forth with one arm." },
+      { id: "x66", reference: true, prompt: "a man walks forward ,makes a u turn to the right side ,walks and then stops." },
+      { id: "x67", reference: true, prompt: "a person walks to the right makes a u-turn clockwise and returns to the left of their initial position facing away" },
+      { id: "x72", reference: true, prompt: "the person starts jumping jacks" },
     ] },
   ];
 
@@ -47,6 +58,10 @@
   const dots = find(".motion-dots");
   const player = find(".motion-player");
   const video = find("video");
+  const [left, right] = find(".motion-labels").children;
+  const originalLabels = [left.textContent, right.textContent, video.getAttribute("aria-label")];
+  const referenceLabels = ["MotionX zero-shot", "HumanML3D ref.",
+    "StableMoFusion on the left (MotionX zero-shot) and on the right (HumanML3D reference)"];
   const poster = video.poster;
   const previous = find(".motion-prev");
   const next = find(".motion-next");
@@ -108,6 +123,11 @@
     find(".motion-count").textContent = count;
     find("#motion-position").textContent = transfer.name + ", example " + count + ". ";
     find("#motion-text").textContent = example.prompt;
+    const [before, after, description] = example.reference ? referenceLabels : originalLabels;
+    left.textContent = before;
+    right.textContent = after;
+    video.setAttribute("aria-label", description);
+    video.title = description;
     if (link) history.replaceState(null, "", "#motions-" + example.id);
     const src = "./static/videos/transfers/" + transfer.id + "/" + example.id + ".mp4";
     if (video.getAttribute("src") === src) return;

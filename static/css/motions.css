@@ -219,3 +219,11 @@
   #motions .motion-dots button { width: 24px; }
   #motions .motion-stage svg { width: 18px; }
 }
+
+@media (max-width: 440px) {
+  .motion-dots:has(button:nth-child(10)) {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+  }
+  #motions .motion-dots:has(button:nth-child(10)) button { width: 30px; height: 30px; }
+}
