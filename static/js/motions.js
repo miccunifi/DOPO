@@ -60,8 +60,8 @@
   const video = find("video");
   const [left, right] = find(".motion-labels").children;
   const originalLabels = [left.textContent, right.textContent, video.getAttribute("aria-label")];
-  const referenceLabels = ["MotionX zero-shot", "HumanML3D ref.",
-    "StableMoFusion on the left (MotionX zero-shot) and on the right (HumanML3D reference)"];
+  const referenceLabels = ["MotionX zero-shot", right.textContent,
+    "StableMoFusion with MotionX zero-shot on the left and After DOPO on the right. The original video labels the right panel “HumanML3D Ref. Swap”."];
   const poster = video.poster;
   const previous = find(".motion-prev");
   const next = find(".motion-next");
