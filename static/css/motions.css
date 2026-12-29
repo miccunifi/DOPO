@@ -191,6 +191,10 @@
 .motion-player:fullscreen > * { width: min(calc(100vw - 56px), calc((100vh - 60px) * 8 / 3)); }
 .motion-player:fullscreen .motion-labels span + span { background: #126ebb; }
 
+@media (min-width: 1024px) and (max-width: 1150px) {
+  #motions .motion-transfers button { padding-inline: .33rem; font-size: .9rem; }
+}
+
 @media (max-width: 1023px) {
   .motion-transfers { display: none; }
   .motion-select {

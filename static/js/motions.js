@@ -11,12 +11,19 @@
       { id: "t01", prompt: "a person jumping while rasing both hands, and move apart legs" },
       { id: "t04", prompt: "a person is walking backwards." },
       { id: "t09", prompt: "a person lightly kicks something with their right leg." },
+      { id: "c01_b2h_raises_both", hideTooltip: true, prompt: "a person raises both hands and pushes outward, then return hands to a downward starting position. the person the puts both hands on hips, and return them to sides one more time before slightly crossing both arms." },
     ] },
     { id: "b2m", name: "BABEL → MotionX", examples: [
       { id: "t13", prompt: "a person who is standing with his hands by his sides bends his knees and jumps in place, twice." },
       { id: "t12", prompt: "a man jumps from side to side with his hands to his torso." },
       { id: "t30", prompt: "a person jumps up and down several times." },
       { id: "t33", prompt: "A woman is sitting and touching her hands to her head at the same time." },
+      { id: "c04_b2m_walks_bends", hideTooltip: true, prompt: "a person walks forward and bends down and grabs his right knee in pain. he attempts to straighten up and walk forward and then bends down to grab his knee again. he then walks backward to his right." },
+      { id: "c05_b2m_bends_at", hideTooltip: true, prompt: "a person bends down at the waist and picks up something from the floor with both hands and places the object to the right side, then turns to the left side and grabs something waist high with both hands." },
+      { id: "c07_b2m_has_both", hideTooltip: true, prompt: "man has both hands on his hips, flares elbows outward and looks right. he drops both hands down at his sides and he waves hi several times with his left hand. he brings his left hand up to his mouth as if sneezing or coughing." },
+      { id: "c08_b2m_begins_stan", hideTooltip: true, prompt: "a man begins in a standing position. he reaches out with his right hand to grasp something nearby at waist height. he then steps forward a few steps and extends his right hand out. he ends by returning his right hand to his side." },
+      { id: "c10_b2m_steps_leave", hideTooltip: true, prompt: "a person steps forward, leave over and picks something up with his right hand and something with his left hand, then uses what is in his right hand to caress what is in his left hand before returning both items to their original places." },
+      { id: "c12_b2m_leans_right", hideTooltip: true, prompt: "person leans down to the right and reaches out with his left arm as if grabbing something, then turns to the right and makes another grabbing motion, then makes a buffing motion with his left arm as if cleaning off something he picked up, and then leaning down once more with his left arm." },
     ] },
     { id: "h2b", name: "HumanML3D → BABEL", examples: [
       { id: "x05", prompt: "walk in half a circle" },
@@ -26,12 +33,21 @@
       { id: "x06", prompt: "swing arms" },
       { id: "x08", prompt: "stretch" },
       { id: "x02", prompt: "turn left" },
+      { id: "c23_h2b_roll_upper", hideTooltip: true, prompt: "roll upper body in circular motion from waist" },
+      { id: "c25_h2b_make_large", hideTooltip: true, prompt: "make large counter clockwise circles with left leg in front of body" },
+      { id: "c27_h2b_stretch_leg", hideTooltip: true, prompt: "stretch his legs up and walk" },
     ] },
     { id: "h2m", name: "HumanML3D → MotionX", examples: [
       { id: "x32", prompt: "the person slide right his left foot." },
       { id: "x35", prompt: "a woman performs a Maruta Aerial." },
       { id: "x24", prompt: "A person plays Zither." },
       { id: "x28", prompt: "A man and woman are walking, hugging." },
+      { id: "c13_h2m_figure_lift", hideTooltip: true, prompt: "figure lifts right foot up to left inner thigh, then spreads arms out wide, holding this postion momentarily. figure then drops arms and right leg, proceeding to move to the right and spread legs wide." },
+      { id: "c15_h2m_peraon_walk", hideTooltip: true, prompt: "a peraon walks forward, bows slightly, and waves with their left hand.the person then turns slightly to the left while continuing to wave and moves foward while waving." },
+      { id: "c17_h2m_appearing_b", hideTooltip: true, prompt: "a woman, appearing to be doing yoga, bends backward and makes a bridge with her body. she then lifts her right leg up straight and plants back down and stands back upright." },
+      { id: "c18_h2m_oerson_face", hideTooltip: true, prompt: "a oerson faces front, swing arms to the right twice, turns to the back and swings arms to the left, turns to the front and swinfs arms to the right, as if playing tennis" },
+      { id: "c20_h2m_waves_left", hideTooltip: true, prompt: "a person waves their left hand, sways from back and forth, then waves around their right hand, then puts both hands on their hips and shifts their weight onto their left side" },
+      { id: "c22_h2m_raises_one", hideTooltip: true, prompt: "a person raises one arm and waves it length-wise behind their back and then in front, then brings both arms perpendicular to the body, fists near shoulders." },
     ] },
     { id: "m2h", name: "MotionX → HumanML3D", examples: [
       { id: "m15", prompt: "a person is spinning and a circle and then kicks his red foot." },
@@ -48,6 +64,18 @@
       { id: "x66", reference: true, prompt: "a man walks forward ,makes a u turn to the right side ,walks and then stops." },
       { id: "x67", reference: true, prompt: "a person walks to the right makes a u-turn clockwise and returns to the left of their initial position facing away" },
       { id: "x72", reference: true, prompt: "the person starts jumping jacks" },
+    ] },
+    { id: "m2b", name: "MotionX → BABEL", examples: [
+      { id: "c30_m2b_style_hair", hideTooltip: true, prompt: "style hair with right hand" },
+      { id: "c32_m2b_roll_right", hideTooltip: true, prompt: "roll right ankle in front of body clockwise" },
+      { id: "c33_m2b_punching_le", hideTooltip: true, prompt: "punching left to the top" },
+      { id: "c34_m2b_hop_side", hideTooltip: true, prompt: "hop side to side with hands in front of groin" },
+      { id: "c35_m2b_punching_ri", hideTooltip: true, prompt: "punching right to the top" },
+      { id: "c36_m2b_move_left", hideTooltip: true, prompt: "move left arm in circles" },
+      { id: "c37_m2b_right_hand", hideTooltip: true, prompt: "right hand wave gesture series" },
+      { id: "c38_m2b_rotate_wais", hideTooltip: true, prompt: "rotate waist in circular motion" },
+      { id: "c39_m2b_windmill_bo", hideTooltip: true, prompt: "windmill both arms from shoulder" },
+      { id: "c40_m2b_move_right", hideTooltip: true, prompt: "move right arm in circles" },
     ] },
   ];
 
@@ -122,7 +150,7 @@
     find("#motion-position").textContent = transfer.name + ", example " + count + ". ";
     find("#motion-text").textContent = example.prompt;
     left.textContent = example.reference ? "MotionX zero-shot" : originalLeft;
-    if (example.reference) video.removeAttribute("title");
+    if (example.reference || example.hideTooltip) video.removeAttribute("title");
     else video.title = "Pretrained model on the left and DOPO on the right";
     if (link) history.replaceState(null, "", "#motions-" + example.id);
     const src = "./static/videos/transfers/" + transfer.id + "/" + example.id + ".mp4";
